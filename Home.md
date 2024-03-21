@@ -1,0 +1,1 @@
+[Documentação Sucinta](https://github.com/Eduardo-Portos/Treino/wiki)
